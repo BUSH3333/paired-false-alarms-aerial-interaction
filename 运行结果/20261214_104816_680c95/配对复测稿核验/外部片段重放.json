@@ -1,0 +1,1867 @@
+{
+  "classes": [
+    "踢人",
+    "推人",
+    "拍背",
+    "拥抱",
+    "递物",
+    "握手"
+  ],
+  "seeds": [
+    17,
+    42,
+    2026
+  ],
+  "sha256": {
+    "action_geometry_v1/runs/joint_id_17/best.pt": "e50b3cc167c4fe40eec6841ea6361d089cea9e2387325f2e83466e361cfed2e2",
+    "action_geometry_v1/runs/joint_id_42/best.pt": "2be24ebb37b74074b86ae894c9eb495bce933f6d529e39093176c83a7c08eeb4",
+    "action_geometry_v1/runs/joint_id_2026/best.pt": "673d9d7a1e75dc5c28efa782ea3c4babc32b437d741406ebecbcd5eeb4f160c2",
+    "interaction_temporal_v1/run/model561.npz": "5fbc06ef70150a6e66ab8f919626a8f42c1c3e4ac8dcdf0281ea2312594df0c3"
+  },
+  "clips": {
+    "Aeriform_32": {
+      "source": {
+        "video": "Human-Human Interaction/2/ACT_24_1(3).mp4",
+        "label": "handshaking",
+        "i": 5,
+        "j": 57,
+        "a": 1174,
+        "b": 1257
+      },
+      "labels": [
+        5,
+        5,
+        5
+      ],
+      "probabilities": [
+        [
+          0.14397751660256097,
+          0.19286202814286738,
+          0.04448360404776283,
+          0.11502613040914576,
+          0.17278253873514185,
+          0.33086818206252117
+        ],
+        [
+          0.07656691870156088,
+          0.14157816857840438,
+          0.027001235856977227,
+          0.07163202319976594,
+          0.1286073308068,
+          0.5546143228564916
+        ],
+        [
+          0.06333066768999286,
+          0.240056510681244,
+          0.020767655062631642,
+          0.05104116356013777,
+          0.29089163068231094,
+          0.3339123723236828
+        ]
+      ],
+      "q": 0.28125,
+      "both": 9,
+      "frames": [
+        {
+          "position": 1,
+          "frame": 1174,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 2,
+          "frame": 1177,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 3,
+          "frame": 1179,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 4,
+          "frame": 1182,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 5,
+          "frame": 1185,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 6,
+          "frame": 1187,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 7,
+          "frame": 1190,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 8,
+          "frame": 1193,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 9,
+          "frame": 1195,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 10,
+          "frame": 1198,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 11,
+          "frame": 1201,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 12,
+          "frame": 1203,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 13,
+          "frame": 1206,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 14,
+          "frame": 1209,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 15,
+          "frame": 1211,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 16,
+          "frame": 1214,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 17,
+          "frame": 1217,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 18,
+          "frame": 1220,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 19,
+          "frame": 1222,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 0,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 20,
+          "frame": 1225,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 21,
+          "frame": 1228,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 22,
+          "frame": 1230,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 23,
+          "frame": 1233,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 24,
+          "frame": 1236,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 25,
+          "frame": 1238,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 26,
+          "frame": 1241,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 27,
+          "frame": 1244,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 28,
+          "frame": 1246,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 29,
+          "frame": 1249,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 30,
+          "frame": 1252,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 2,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 31,
+          "frame": 1254,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 32,
+          "frame": 1257,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 3,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        }
+      ],
+      "raw_both": 20
+    },
+    "Aeriform_34": {
+      "source": {
+        "video": "Human-Human Interaction/2/ACT_24_1(3).mp4",
+        "label": "hugging",
+        "i": 5,
+        "j": 7,
+        "a": 1265,
+        "b": 1344
+      },
+      "labels": [
+        1,
+        1,
+        1
+      ],
+      "probabilities": [
+        [
+          0.30570702234319336,
+          0.4192545322198152,
+          0.03461504463719614,
+          0.05114276508544336,
+          0.12288715739482457,
+          0.06639347831952744
+        ],
+        [
+          0.1007509975229321,
+          0.5427883410652459,
+          0.0366045601116157,
+          0.04587900510065424,
+          0.1680561065931839,
+          0.10592098960636828
+        ],
+        [
+          0.21601390156448733,
+          0.47006720699005866,
+          0.032681617966331455,
+          0.042763746364726664,
+          0.17781155273693472,
+          0.06066197437746123
+        ]
+      ],
+      "q": 0.03125,
+      "both": 1,
+      "frames": [
+        {
+          "position": 1,
+          "frame": 1265,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 2,
+          "frame": 1268,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 3,
+          "frame": 1270,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 4,
+          "frame": 1273,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 5,
+          "frame": 1275,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 6,
+          "frame": 1278,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 7,
+          "frame": 1280,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 8,
+          "frame": 1283,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 9,
+          "frame": 1285,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 10,
+          "frame": 1288,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 11,
+          "frame": 1290,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 12,
+          "frame": 1293,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 13,
+          "frame": 1296,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 14,
+          "frame": 1298,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 15,
+          "frame": 1301,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 16,
+          "frame": 1303,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 17,
+          "frame": 1306,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 18,
+          "frame": 1308,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 19,
+          "frame": 1311,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 20,
+          "frame": 1313,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 21,
+          "frame": 1316,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 22,
+          "frame": 1319,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 23,
+          "frame": 1321,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 24,
+          "frame": 1324,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 25,
+          "frame": 1326,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 26,
+          "frame": 1329,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 27,
+          "frame": 1331,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 28,
+          "frame": 1334,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 29,
+          "frame": 1336,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 30,
+          "frame": 1339,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 31,
+          "frame": 1341,
+          "joints": [
+            12,
+            12
+          ],
+          "local_id": 1,
+          "raw_12_per_person": [
+            12,
+            12
+          ]
+        },
+        {
+          "position": 32,
+          "frame": 1344,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        }
+      ],
+      "raw_both": 2
+    },
+    "Okutama_original_18": {
+      "source": {
+        "video": "1.2.10",
+        "label": "hugging",
+        "i": 28,
+        "j": 29,
+        "a": 1000,
+        "b": 1080
+      },
+      "labels": [
+        -1,
+        -1,
+        -1
+      ],
+      "probabilities": null,
+      "q": 0.0,
+      "both": 0,
+      "frames": [
+        {
+          "position": 1,
+          "frame": 1000,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 2,
+          "frame": 1003,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 3,
+          "frame": 1005,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 4,
+          "frame": 1008,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 5,
+          "frame": 1010,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 6,
+          "frame": 1013,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 7,
+          "frame": 1015,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 8,
+          "frame": 1018,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 9,
+          "frame": 1021,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 10,
+          "frame": 1023,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 11,
+          "frame": 1026,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 12,
+          "frame": 1028,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 13,
+          "frame": 1031,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 14,
+          "frame": 1034,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 15,
+          "frame": 1036,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 16,
+          "frame": 1039,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 17,
+          "frame": 1041,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 18,
+          "frame": 1044,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 19,
+          "frame": 1046,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 20,
+          "frame": 1049,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 21,
+          "frame": 1052,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 22,
+          "frame": 1054,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 23,
+          "frame": 1057,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 24,
+          "frame": 1059,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 25,
+          "frame": 1062,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 26,
+          "frame": 1065,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            12
+          ]
+        },
+        {
+          "position": 27,
+          "frame": 1067,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 28,
+          "frame": 1070,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 29,
+          "frame": 1072,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 30,
+          "frame": 1075,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 31,
+          "frame": 1077,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        },
+        {
+          "position": 32,
+          "frame": 1080,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            12,
+            0
+          ]
+        }
+      ],
+      "raw_both": 0
+    },
+    "Okutama_RTM_18": {
+      "source": {
+        "video": "1.2.10",
+        "label": "hugging",
+        "i": 28,
+        "j": 29,
+        "a": 1000,
+        "b": 1080
+      },
+      "labels": [
+        0,
+        1,
+        0
+      ],
+      "probabilities": [
+        [
+          0.44340140167056086,
+          0.21300252115854543,
+          0.04186691718986727,
+          0.04109766784503131,
+          0.15420406012313462,
+          0.10642743201286062
+        ],
+        [
+          0.2136438704215091,
+          0.2784398958460973,
+          0.04930331838496568,
+          0.03293845757495077,
+          0.22779053984560943,
+          0.1978839179268677
+        ],
+        [
+          0.3068564451277004,
+          0.2784576084981319,
+          0.04189003538895333,
+          0.03457232179840643,
+          0.227593308430502,
+          0.11063028075630586
+        ]
+      ],
+      "q": 0.0,
+      "both": 5,
+      "frames": [
+        {
+          "position": 1,
+          "frame": 1000,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            2
+          ]
+        },
+        {
+          "position": 2,
+          "frame": 1003,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 3,
+          "frame": 1005,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 4,
+          "frame": 1008,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 5,
+          "frame": 1010,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 6,
+          "frame": 1013,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 7,
+          "frame": 1015,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 8,
+          "frame": 1018,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 9,
+          "frame": 1021,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 10,
+          "frame": 1023,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 11,
+          "frame": 1026,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 12,
+          "frame": 1028,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 13,
+          "frame": 1031,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 14,
+          "frame": 1034,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 15,
+          "frame": 1036,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 16,
+          "frame": 1039,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 17,
+          "frame": 1041,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 18,
+          "frame": 1044,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 19,
+          "frame": 1046,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            1,
+            0
+          ]
+        },
+        {
+          "position": 20,
+          "frame": 1049,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 21,
+          "frame": 1052,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            0
+          ]
+        },
+        {
+          "position": 22,
+          "frame": 1054,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            3,
+            2
+          ]
+        },
+        {
+          "position": 23,
+          "frame": 1057,
+          "joints": [
+            6,
+            3
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            6,
+            3
+          ]
+        },
+        {
+          "position": 24,
+          "frame": 1059,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            3
+          ]
+        },
+        {
+          "position": 25,
+          "frame": 1062,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            2,
+            3
+          ]
+        },
+        {
+          "position": 26,
+          "frame": 1065,
+          "joints": [
+            2,
+            5
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            2,
+            5
+          ]
+        },
+        {
+          "position": 27,
+          "frame": 1067,
+          "joints": [
+            3,
+            7
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            3,
+            7
+          ]
+        },
+        {
+          "position": 28,
+          "frame": 1070,
+          "joints": [
+            5,
+            6
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            5,
+            6
+          ]
+        },
+        {
+          "position": 29,
+          "frame": 1072,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            5
+          ]
+        },
+        {
+          "position": 30,
+          "frame": 1075,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            0,
+            3
+          ]
+        },
+        {
+          "position": 31,
+          "frame": 1077,
+          "joints": [
+            0,
+            0
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            3,
+            3
+          ]
+        },
+        {
+          "position": 32,
+          "frame": 1080,
+          "joints": [
+            5,
+            3
+          ],
+          "local_id": -1,
+          "raw_12_per_person": [
+            5,
+            3
+          ]
+        }
+      ],
+      "raw_both": 26
+    }
+  },
+  "checks": {
+    "Aeriform": {
+      "total_clips": 116,
+      "valid_clips": 8,
+      "predictions_checked": 348,
+      "differences": 0
+    },
+    "Okutama_original": {
+      "total_clips": 19,
+      "valid_clips": 0,
+      "predictions_checked": 57,
+      "differences": 0
+    },
+    "Okutama_RTM": {
+      "total_clips": 19,
+      "valid_clips": 2,
+      "predictions_checked": 57,
+      "differences": 0
+    }
+  },
+  "raw_annotations_verified": true
+}

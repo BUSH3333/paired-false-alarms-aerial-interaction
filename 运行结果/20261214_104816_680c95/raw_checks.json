@@ -1,0 +1,103 @@
+{
+  "shared_dates": [
+    "0828",
+    "0830",
+    "0831",
+    "0901",
+    "0904",
+    "0906",
+    "0907",
+    "0911",
+    "0915",
+    "0920",
+    "0924",
+    "0925",
+    "0926",
+    "0928",
+    "0929",
+    "1002",
+    "1004"
+  ],
+  "splits": {
+    "evaluation": {
+      "n": 212,
+      "people": 26,
+      "classes": [
+        36,
+        36,
+        35,
+        35,
+        35,
+        35
+      ],
+      "raw_archive": "raw/uav773.zip",
+      "checked_raw_sha256": 212,
+      "input_elements_all_equal": true,
+      "source_cache_sha256": "73aec3c2099221a03c9bb7d4e6f827fce7e9fd6b63066bcd5c1e61c9763d89c7"
+    },
+    "external_ntu": {
+      "n": 120,
+      "people": 20,
+      "classes": [
+        20,
+        20,
+        20,
+        20,
+        20,
+        20
+      ],
+      "raw_archive": "raw/ntu120.zip",
+      "checked_raw_sha256": 120,
+      "input_elements_all_equal": true,
+      "source_cache_sha256": "f38eca276e08d2dbb17741f6b0ce346eff0633805920b1f9f2917d1a0aae6693"
+    },
+    "calibration": {
+      "n": 112,
+      "people": 15,
+      "classes": [
+        19,
+        19,
+        19,
+        19,
+        18,
+        18
+      ],
+      "raw_archive": "raw/uav773.zip",
+      "checked_raw_sha256": 112,
+      "input_elements_all_equal": true,
+      "source_cache_sha256": "21687a0ea45b5abe315a4a358d2c02ea2cb5a552871ef392a2656e49ce684a11"
+    },
+    "selection": {
+      "n": 114,
+      "people": 15,
+      "classes": [
+        19,
+        19,
+        19,
+        19,
+        19,
+        19
+      ],
+      "raw_archive": "raw/uav773.zip",
+      "checked_raw_sha256": 114,
+      "input_elements_all_equal": true,
+      "source_cache_sha256": "7a9dbce1a6e9a570c39e88865294b52c1e142a89cb51e7a045e7b06865b8d343"
+    },
+    "fit": {
+      "n": 335,
+      "people": 41,
+      "classes": [
+        56,
+        55,
+        56,
+        56,
+        56,
+        56
+      ],
+      "raw_archive": "raw/uav773.zip",
+      "checked_raw_sha256": 335,
+      "input_elements_all_equal": true,
+      "source_cache_sha256": "319a90d9e1981c4b8850fa6487f1de5dfd3503d1418c71a290a0468bab2e854c"
+    }
+  }
+}

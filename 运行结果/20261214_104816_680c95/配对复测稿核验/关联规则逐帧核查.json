@@ -1,0 +1,32 @@
+{
+  "规则": {
+    "min_common_joints": 8,
+    "max_match_cost": 0.75,
+    "min_margin": 0.25,
+    "min_separation": 0.25,
+    "min_segment_frames": 16,
+    "min_segment_fraction": 0.5
+  },
+  "总位置数": 6784,
+  "关节齐全": 5231,
+  "齐全且有编号": 4935,
+  "齐全但无编号": 296,
+  "涉及片段数": 83,
+  "首个触发条件": {
+    "ambiguous_assignment": 7,
+    "motion_gate": 257,
+    "people_too_close": 32
+  },
+  "图7拥抱片段": [
+    [
+      24,
+      113,
+      "motion_gate"
+    ],
+    [
+      29,
+      137,
+      "motion_gate"
+    ]
+  ]
+}

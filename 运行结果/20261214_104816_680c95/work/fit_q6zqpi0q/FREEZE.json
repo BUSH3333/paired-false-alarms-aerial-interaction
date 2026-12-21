@@ -1,0 +1,11 @@
+{
+  "created_utc": "2026-12-14T02:51:43.843269+00:00",
+  "chosen": "old_part_time",
+  "files": {
+    "PROTOCOL.json": "ce23bcf92f7c9043b417d9f5b18e8a6d95aa2179681411817d4eb75ba90a79cd",
+    "CHOICE.json": "456997de46634f82827a7baec31b7acb66b9abca04d94beec951e980d88df735",
+    "SELECTION.json": "84c4abe4a380d2d8a9d1ccc39d1734ce3aee568b0187ea14466af9004eca4726",
+    "model335.npz": "8623f9a49c754099a77552830f19aa6e2d46e41e8d54286c3b2fd802cb10b9c9",
+    "model561.npz": "5fbc06ef70150a6e66ab8f919626a8f42c1c3e4ac8dcdf0281ea2312594df0c3"
+  }
+}

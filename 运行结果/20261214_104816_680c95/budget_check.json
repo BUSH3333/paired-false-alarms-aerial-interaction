@@ -1,0 +1,17 @@
+{
+  "n_subjects": 26,
+  "draws": 10000,
+  "seed": 20261130,
+  "ensemble_correct": 141,
+  "ensemble_recalled": 49,
+  "ensemble_fp": 6,
+  "ensemble_fpr_descriptive_ci_points": [
+    1.1363636363636365,
+    9.090909090909092
+  ],
+  "ensemble_recall_descriptive_ci_points": [
+    53.03030303030303,
+    80.26315789473684
+  ],
+  "selection_aware": false
+}

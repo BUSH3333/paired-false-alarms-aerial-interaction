@@ -1,0 +1,61 @@
+{
+  "created_utc": "2026-12-14T02:51:34.596665+00:00",
+  "spec": {
+    "arms": {
+      "old": [
+        "geom"
+      ],
+      "part": [
+        "part"
+      ],
+      "old_part": [
+        "geom",
+        "part"
+      ],
+      "old_part_time": [
+        "geom",
+        "part",
+        "time"
+      ]
+    },
+    "seeds": [
+      17,
+      42,
+      2026
+    ],
+    "training_raw_audit": {
+      "fit_clips": 335,
+      "native_frames": 38886,
+      "body_counts": {
+        "2": 38886
+      }
+    },
+    "primary": "OOF-selected geometry fused with existing joint-ID lite, 561 official train vs historical incumbent 335. Separate size-matched old and new and standalone geometric controls.",
+    "choice": "Highest pooled out-of-fold 6-class macro-F1 of geometric classifier on 335 only; leave each existing subject/day component out once (6 unequal components). Tie: listed order. Fixed 114 evaluation before refit. No gradient updates to pre-existing 3 neural networks.",
+    "fitting": "First fit geometry on 335 only; after method selection freeze, refit each exact same geometry arm on 561=335+114+112. No post-refit validation or threshold fitting on those 561.",
+    "model": "Per-view train median/IQR, clipped standardized coordinates, median pair-distance RBF. Equal kernel average, single ridge penalty .05. Fixed fusion softmax(log p_joint_ID + 4*ridge). Unknown when structurally empty.",
+    "temporal": "32 common positions. Three zero-sum contrasts x 3 temporal dilations, fit-only quartile exceedance and clip response tails. This is a custom model, not MiniRocket or IGFormer.",
+    "metrics": "acc,macro-F1,pooled kick/push P R F1, rank AUC over valid, normal FPR; 6-class argmax, unknown retained in recall. Average seed-specific metrics. 2000 paired main-person bootstrap replicates, not independent seed replicates.",
+    "limits": "Historical official test and NTU results known from prior work. Official aerial score retrospective, NTU fixed-camera cross-domain, opponent IDs incomplete. No independent new aerial data.",
+    "files": {
+      "interaction_temporal_v1\\features.py": "d4181d8eab289993d32bff307c6bb66d15421ecac1f33ac1fa95735acffeb3ca",
+      "interaction_temporal_v1\\run.py": "76e4d01667780111762ae7540d66d22ad26add37d7dfd8dc67e00010f7ca909a",
+      "action_geometry_v1\\geometry.py": "1190a700ac6cd5d0bb8725badfb71d61fb820e47ca4e3cb86676e7340a0142fa",
+      "action_geometry_v1\\experiment.py": "5e8ad4296585213651d44e875aed92d54474bb9fd50d940cb173e2689239f377",
+      "action_geometry_v1\\SELECTION_FREEZE.json": "90149ad816b0a5d07c7d28e3b09601bae298f19dd87627b8cc744a999fa2cf7e",
+      "action_geometry_v1\\geometry.npz": "9645ca91ae8fcaa5202744f04bcfe76f84bff14cc237a18ef00ab88c90c5d7a5",
+      "core_validation_v1\\evaluate.py": "ca7a71861794272f385cd01e71df3085d04168ec996355ea4f6296b51c0e2a3d",
+      "core_validation_v1\\manifest.json": "043954301d543c72e8f1b4c74a9d908cae09278a79695e435ce95744f39fa5e3",
+      "core_validation_v1\\external_manifest.json": "d820d22e29b0c86a500dd50018960607410c8c369e45c66d252157f5e4f8f69e",
+      "core_validation_v1\\fit.npz": "319a90d9e1981c4b8850fa6487f1de5dfd3503d1418c71a290a0468bab2e854c",
+      "core_validation_v1\\selection.npz": "7a9dbce1a6e9a570c39e88865294b52c1e142a89cb51e7a045e7b06865b8d343",
+      "core_validation_v1\\calibration.npz": "21687a0ea45b5abe315a4a358d2c02ea2cb5a552871ef392a2656e49ce684a11",
+      "core_validation_v1\\evaluation.npz": "73aec3c2099221a03c9bb7d4e6f827fce7e9fd6b63066bcd5c1e61c9763d89c7",
+      "core_validation_v1\\external_ntu.npz": "f38eca276e08d2dbb17741f6b0ce346eff0633805920b1f9f2917d1a0aae6693",
+      "action_geometry_v1\\selection_predictions.npz": "8dcd90c6088aa8d5da596d171973c918cd7897fd4736f493e735e9e54dc906d6",
+      "action_geometry_v1\\calibration_predictions.npz": "5b02d2c372add61375a39218f4813a132352ed08a452645b2898f53351aad7c6",
+      "action_geometry_v1\\evaluation_predictions.npz": "56a21939e1f541ecab90b12705b37c2cc8a8cfcd1771db36b9192bcad3064fc7",
+      "action_geometry_v1\\external_ntu_predictions.npz": "2b7c0a5301308f1c30ea79af3d2b7ead5b0e70bbb77baa87672a4e70130f61b9"
+    }
+  }
+}

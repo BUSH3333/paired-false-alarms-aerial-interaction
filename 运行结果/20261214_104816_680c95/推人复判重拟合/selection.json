@@ -1,0 +1,219 @@
+{
+  "n": 114,
+  "cut": 0.5958336889351419,
+  "before": {
+    "confusion": [
+      [
+        14,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        18,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        16,
+        0
+      ]
+    ],
+    "push_row": [
+      0,
+      14,
+      1,
+      2,
+      2,
+      0,
+      0
+    ],
+    "push_hits": 14,
+    "push_n": 19,
+    "push_recall": 0.7368421052631579,
+    "push_precision": 0.7777777777777778,
+    "normal_false_alerts": 0,
+    "normal_n": 76,
+    "normal_fpr": 0.0,
+    "acc": 0.8771929824561403,
+    "macro_f1": 0.8748347571518303,
+    "focus_precision": 1.0,
+    "focus_recall": 0.8421052631578947,
+    "focus_f1": 0.9142857142857143,
+    "margin_auc": 0.9837257617728532,
+    "correct": 100
+  },
+  "after": {
+    "confusion": [
+      [
+        14,
+        4,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        14,
+        1,
+        2,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        19,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        19,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        18,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        2,
+        16,
+        0
+      ]
+    ],
+    "push_row": [
+      0,
+      14,
+      1,
+      2,
+      2,
+      0,
+      0
+    ],
+    "push_hits": 14,
+    "push_n": 19,
+    "push_recall": 0.7368421052631579,
+    "push_precision": 0.7777777777777778,
+    "normal_false_alerts": 0,
+    "normal_n": 76,
+    "normal_fpr": 0.0,
+    "acc": 0.8771929824561403,
+    "macro_f1": 0.8748347571518303,
+    "focus_precision": 1.0,
+    "focus_recall": 0.8421052631578947,
+    "focus_f1": 0.9142857142857143,
+    "margin_auc": 0.9778393351800554,
+    "correct": 100
+  },
+  "recovered": 0,
+  "new_false_alerts": 0,
+  "valid": 114,
+  "supported": 107,
+  "eligible": 60,
+  "eligible_true_push": 4,
+  "eligible_normal": 55,
+  "per_true_class": {
+    "踢人": {
+      "n": 19,
+      "changed": 0,
+      "before": 4,
+      "after": 4
+    },
+    "推人": {
+      "n": 19,
+      "changed": 0,
+      "before": 14,
+      "after": 14
+    },
+    "拍背": {
+      "n": 19,
+      "changed": 0,
+      "before": 0,
+      "after": 0
+    },
+    "拥抱": {
+      "n": 19,
+      "changed": 0,
+      "before": 0,
+      "after": 0
+    },
+    "递物": {
+      "n": 19,
+      "changed": 0,
+      "before": 0,
+      "after": 0
+    },
+    "握手": {
+      "n": 19,
+      "changed": 0,
+      "before": 0,
+      "after": 0
+    }
+  },
+  "push_delta_ci": [
+    0.0,
+    0.0
+  ],
+  "fpr_delta_ci": [
+    0.0,
+    0.0
+  ]
+}

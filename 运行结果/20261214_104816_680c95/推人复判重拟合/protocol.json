@@ -1,0 +1,28 @@
+{
+  "created": "2026-12-14T02:51:45.545880+00:00",
+  "targets": [
+    2,
+    3,
+    4
+  ],
+  "base": "default seed 17; 335 OOF for diagnosis, frozen 335 fit for 114 and 112",
+  "specialist": "Push vs all other classes, equally weighted positive/negative totals, =.05 ridge in equal mean of motion-response and old geometry RBF kernels. Frames standardised within clips. 2/4-step lags use same nonnegative local association segment and advancing frame time. Require at least three supported short windows.",
+  "trigger": "Only from pat_back, hug, give_object to push; strict > threshold. Kicks, existing pushes, handshakes and unknown outputs preserved.",
+  "choice": "Six groups with held-out main persons and dates on 335. Maximum of .5 and every eligible normal OOF score, strict >. Refit on supported 335. Ceiling can only increase using eligible normal scores in 114; no parameter selection using 112.",
+  "gate": "Locked comparison on 112: at least one newly correctly detected push and zero extra false alerts on normal clips. One run. No test/NTU scoring or automatic deployment.",
+  "audit": "Previous rounds have seen all three training-side roles. Subject bootstrap 5000 is descriptive. Midpoints, class labels and raw decisions are clip-level. Secondary attention AUC uses signed maximum-class margin, not the historical sum-of-probabilities AUC.",
+  "files": {
+    "push_recovery_v1\\study.py": "7e3cf51b90443b3dc5bd6d48207dfbc5e021754ad71146b8811e2b1802b74bd7",
+    "push_recovery_v1\\specialist.py": "e83e90cd45615bcb93562fbdd5cd12914bade00f87bd23eb0bbe77be9162055d",
+    "phase_refinement_v1\\grouped_run\\predictions.npz": "7541e1742af95bfd2ed54c513948d7c91e9ab0767dca921e50a591428839b35c",
+    "core_validation_v1\\manifest.json": "043954301d543c72e8f1b4c74a9d908cae09278a79695e435ce95744f39fa5e3",
+    "interaction_temporal_v1\\run\\model335.npz": "8623f9a49c754099a77552830f19aa6e2d46e41e8d54286c3b2fd802cb10b9c9",
+    "action_geometry_v1\\runs\\joint_id_17\\best.pt": "e50b3cc167c4fe40eec6841ea6361d089cea9e2387325f2e83466e361cfed2e2",
+    "interaction_temporal_v1\\run.py": "76e4d01667780111762ae7540d66d22ad26add37d7dfd8dc67e00010f7ca909a",
+    "interaction_temporal_v1\\features.py": "d4181d8eab289993d32bff307c6bb66d15421ecac1f33ac1fa95735acffeb3ca",
+    "action_geometry_v1\\geometry.py": "1190a700ac6cd5d0bb8725badfb71d61fb820e47ca4e3cb86676e7340a0142fa",
+    "action_geometry_v1\\experiment.py": "5e8ad4296585213651d44e875aed92d54474bb9fd50d940cb173e2689239f377",
+    "core_validation_v1\\train.py": "3dfabd5fd00d196e079599186186ef1ed630a8efbec55d94a5dcb27eae8ec971",
+    "core_validation_v1\\evaluate.py": "ca7a71861794272f385cd01e71df3085d04168ec996355ea4f6296b51c0e2a3d"
+  }
+}

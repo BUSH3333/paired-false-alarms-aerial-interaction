@@ -1,0 +1,14 @@
+{
+  "max_error": {
+    "oof_predictions.npz": 0.0,
+    "model335.npz": 0.0,
+    "model561.npz": 0.0
+  },
+  "selected": "old_part_time",
+  "oof_metrics": {
+    "old": 0.786855919630753,
+    "part": 0.7632594230778547,
+    "old_part": 0.8051479637757017,
+    "old_part_time": 0.8241021593284605
+  }
+}

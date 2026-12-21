@@ -1,0 +1,22 @@
+{
+  "started": "2026-12-14T10:48:16.055242",
+  "paper": "航拍双人交互误报迁移与推人漏检的回顾性分析_图表与方法修订稿.docx",
+  "mode": "full",
+  "status": "complete",
+  "completed": [
+    "verify_raw.py",
+    "retrain_body.py",
+    "refit_geometry.py",
+    "replay_predictions.py",
+    "check_budget.py",
+    "review_statistics.py",
+    "external_check.py",
+    "open_normal.py",
+    "replay_frontend.py",
+    "paired_examples.py",
+    "audit_manuscript.py",
+    "figures_dec10.py",
+    "summarize.py"
+  ],
+  "finished": "2026-12-14T10:53:32.088507"
+}
