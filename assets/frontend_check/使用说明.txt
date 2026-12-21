@@ -1,0 +1,26 @@
+公开航拍姿态提取方式对照
+
+两批均使用 Okutama-Action 的官方原帧与稳定轨迹标注。原19段来自测试侧，先前已经用于覆盖率审计。新增批次从原数据集训练分区中取第一架无人机的早、午录像，排除既有工程样片1.1.1及原测试录像，各按录像编号升序取前3个。这里的“训练分区”是原发布方的划分，这6个录像没有用于本次动作分类器拟合或选参。全部录像纳入选片登记；6个录像中有3个符合动作及人物配对规则，分别贡献1、13、1段。其余3个为零。两批分别计分。未证实跨录像的参与者与日期独立。
+
+protocol_ok.json 为查看此次模型输出前的方案；videos.json、clips.json、review.json 和 visual-*.jpg 记录录像、帧区间和首、中、末帧人物框核查。raw 内有对应的6份标注与704个不同原始图像文件；共744个片段帧。一帧可对应不同人物对。source_sha256.json 可逐个校验。original 为原姿态流程，rtm 为对每个人物框单独估计17个关节。动作分类器、三个种子、融合参数和0.5分界相同。不同姿态网络的关键点分数并未校准为同一概率。标注框、可分类输出和关联帧比例均不能充当姿态真值。
+
+重放：复现包中双击 01_一键复测.cmd 或运行 01_一键复测.cmd --quick，两种模式都从归档骨架重放表4。前端对照/counts.json 汇总每个分组、动作、录像的段数和判断数，也给出UAV-Human两组的可见数量重叠情况。子目录 scores.csv 的 0/1 为踢人/推人，-1 为未知。每个可分类片段在三个种子下各判一次。
+
+从原帧重新提取：在本目录打开 PowerShell，按本机环境运行
+$posePython = 'E:\佟柏杭\ 根目录\fall-detection-pose\venv\Scripts\python.exe'
+$originalWeights = 'E:\佟柏杭\ 根目录\fall-detection-pose\model_delivery_20261113\weights\yolo26m-pose-fall-v3b.pt'
+& $posePython .\extract_alternatives.py --original $originalWeights --out .\原帧重提
+输出三份 npz。原19段的原流程沿用相邻 okutama_review 的已核对结果。原帧尺寸为1280×720，预测使用双人标注框，RTMPose采用公开 ONNX、RGB 归一化、1.25倍框、192×256输入、SimCC 两轴峰值的较小者及0.5关键点阈值。OpenCV DNN CPU 推理，未用本论文样本重训姿态网络。new_midpoints.jpg 与 old_midpoints.jpg 是两批中间帧姿态叠图，黄、青色区分两个裁剪框的输出，不用于改变样本清单。
+
+原始资料与权重
+Barekatain et al. Okutama-Action, CVPR Workshops, 2017. DOI 10.1109/CVPRW.2017.267.
+https://okutama-action.org/
+https://www.kaggle.com/datasets/tnganhkit/okutama-action-yolo
+原帧和标注保持原样。数据来源标注的许可为 CC BY-NC-SA 3.0。核查图在原帧上叠加标注或关节，以同一许可使用：https://creativecommons.org/licenses/by-nc-sa/3.0/
+Jiang et al. RTMPose, 2023. https://arxiv.org/abs/2303.07399
+https://github.com/open-mmlab/mmpose/tree/main/projects/rtmpose
+https://download.openmmlab.com/mmpose/v1/projects/rtmposev1/onnx_sdk/rtmpose-m_simcc-body7_pt-body7_420e-256x192-e48f03d0_20230504.zip
+文件 rtmpose-m.onnx 从作者的部署包原样提取。哈希见 protocol_ok.json。研究记录使用本地方案与名单的哈希，未作第三方预注册。
+
+
+附表G的 additional_normals.zip 仅保存UAV-Human官方v1测试侧四类新增动作的140条原始骨架；仅供本项目本地复核。全库来源与许可见 https://github.com/SUTDCV/UAV-Human 。normal_protocol.json 记录动作范围与原分界。完整或快速复测均从这140条原始骨架推理，输出新增正常动作/predictions.csv 和 normal_counts.json，可按主参与者、日期、动作或随机种子核对。

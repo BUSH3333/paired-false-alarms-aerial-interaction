@@ -1,0 +1,39 @@
+{
+  "dataset": "打架发生冲突目标检测数据集",
+  "provider_page": "https://mine.vovzoo.cn/buy/26",
+  "data": "Local purchased dataset, original valid partition, all images accounted for. No training. Outcome assessed only on annotated regions. Empty labels have no region and are recorded separately. No six-class action predictions.",
+  "weights": "yolo26m-pose-fall-v3b.pt",
+  "weight_sha256": "49668040c4bf149d55406997b05a0cf867225b66ccd7e26d83fd145d3a4cba7d",
+  "settings": {
+    "image_size": 256,
+    "box_conf": 0.25,
+    "joint_conf": 0.5,
+    "nms_iou": 0.7,
+    "agnostic_nms": true,
+    "rect": false,
+    "batch": 8,
+    "crop_padding": 0.35,
+    "map_to_coco17": [
+      0,
+      15,
+      14,
+      17,
+      16,
+      5,
+      2,
+      6,
+      3,
+      7,
+      4,
+      11,
+      8,
+      12,
+      9,
+      13,
+      10
+    ]
+  },
+  "comparison": "One whole-image prediction per nonempty image versus one crop per labeled region, symmetrically expanding by 0.35 times its longer side and clipping at image borders. Count predicted person boxes whose centers are inside the original labeled region. Pool all 5 posture labels; identical NMS and settings. Regions may overlap; counts are not unique people.",
+  "target": "Primary descriptive count: at least two detected boxes in a region, each with at least one same-side shoulder/hip pair (COCO 5/11 or 6/12) above or equal to 0.5 with nonzero distance. Count gains/losses for the same region and rows with 0, 1 or >=2 eligible detections. A positive result does not establish who interacted or correctness of keypoint assignment. No interval based on independent frames; no event, sequence, camera or participant IDs supplied.",
+  "peek": "Before scoring, inspect 24 nonempty images sorted by SHA256('still-window-v1|' + stem). Gross check showed examples of individual and collective boxes, close-ups, indoor, outdoor, sport and surveillance views. Do not use these checks as labels, to select images, or to change the outcome."
+}

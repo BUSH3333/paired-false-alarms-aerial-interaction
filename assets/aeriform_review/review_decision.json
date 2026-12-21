@@ -1,0 +1,6 @@
+{
+  "method": "Reviewed midpoint crops from all 116 candidates before reading any classifier outputs. Pre-specified here for the primary descriptive table. Keep all candidates as a sensitivity table.",
+  "exclude_video": "Misc/5/ACT_20_1(5).mp4",
+  "reason": "All six paired-box midpoint crops (109 through 114, zero-based) fail to locate the annotated pair. Several show only grass. The annotation/video alignment on this source cannot be established.",
+  "others": "Detection/pose failures and visually occluded people in the remaining videos stay in the denominators. A midpoint review is not independent, full-clip adjudication."
+}

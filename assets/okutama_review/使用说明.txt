@@ -1,0 +1,25 @@
+Okutama-Action 握手与拥抱的外部复核
+
+本目录保留第一架无人机官方测试侧全部5个录像的原始轨迹标注、19段候选所需的777幅不同原帧，以及可直接重放的姿态坐标和逐段预测。原帧按候选展开为827个片段帧，同一原帧可对应两组正在互动的人。19段均在查看输出前保留，动作取自原数据集，三帧检查由本次分析完成。录像之间的人员及日期独立性未逐一确认。
+
+原始资料：M. Barekatain, M. Martí, H.-F. Shih, et al. Okutama-Action: An Aerial View Video Dataset for Concurrent Human Action Detection. CVPR Workshops, 2017. DOI 10.1109/CVPRW.2017.267
+作者数据页 https://okutama-action.org/
+项目与原始文件结构 https://github.com/miquelmarti/Okutama-Action
+本次取数镜像 https://www.kaggle.com/datasets/tnganhkit/okutama-action-yolo
+作者项目采用 CC BY-NC-SA 3.0，https://creativecommons.org/licenses/by-nc-sa/3.0/ 。原帧和标注保留原样。三帧核查图和源自图像的汇编按同一许可使用。黄色与青色框为本文据原轨迹额外叠加。raw_sha256.json 列出了使用的每份原始文件的 SHA-256。
+
+在论文复现包根目录下双击 01_一键复测.cmd，或用 --quick 模式。两种模式都会从此处冻结骨架重新推理并与 scores.csv 逐段核对，再输出表3。scores.csv 的 -1 表示未知，0和1分别表示踢人和推人。valid=False 的行不计入条件误报率分母。q 是按32个采样位置计算的有效关联帧比例。Okutama没有任何一段可分类，误报率不可估计。
+
+从原帧重新提取
+在本目录打开 PowerShell，在已安装项目中运行下列命令。若迁移电脑，请将前两行替换为新机上的项目 Python 与同一姿态权重。
+$posePython = 'E:\佟柏杭\ 根目录\fall-detection-pose\venv\Scripts\python.exe'
+$poseWeights = 'E:\佟柏杭\ 根目录\fall-detection-pose\model_delivery_20261113\weights\yolo26m-pose-fall-v3b.pt'
+& $posePython .\score_ok.py --weights $poseWeights --out .\原帧重提
+& $posePython .\trace_ok.py .\原帧重提\poses.npz .\原帧重提\trace.json
+Compare-Object (Get-Content .\scores.csv) (Get-Content .\原帧重提\scores.csv)
+
+protocol_ok.json 为看输出前保存的样本与计分规则。clips.json 为冻结片段清单。review.json 记录名单指纹及三帧核查，visual-*.jpg 是对应画面。cohort_ok.py 可从 raw/TestSetFrames 的轨迹标注重建名单。model_hashes.json 用于核对三个身体分支与561段几何模型，姿态权重指纹取自相邻 aeriform_review/protocol.json。poses.npz 保存未做32位置采样的逐帧关键点。trace.json 可定位在时间采样前中断的片段。
+
+
+运行对照 control.json 记录从 Aeriform 原视频复算归档中关联比例最高的握手片段。它用于检查推理链路，单独列示，不加入 Okutama 计数。若需重做，可运行下列命令，将工程目录改为本地现有路径。
+& $posePython .\control_aero.py --aeriform-experiment 'C:\Users\gentle cat\Documents\ChatGPT\无人机\experiments\aeriform_external' --weights $poseWeights --out .\运行对照

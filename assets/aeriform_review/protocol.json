@@ -1,0 +1,31 @@
+{
+  "frontend": "yolo26m-pose-fall-v3b.pt",
+  "sha256": "49668040c4bf149d55406997b05a0cf867225b66ccd7e26d83fd145d3a4cba7d",
+  "box_conf": 0.25,
+  "joint_conf": 0.5,
+  "imgsz": 256,
+  "crop": "union of two annotated boxes plus 0.35 max dimension margin",
+  "box_assignment": "one-to-one maximum IoU sum, min IoU .15",
+  "coco17_from_18": [
+    0,
+    15,
+    14,
+    17,
+    16,
+    5,
+    2,
+    6,
+    3,
+    7,
+    4,
+    11,
+    8,
+    12,
+    9,
+    13,
+    10
+  ],
+  "q": 0.5,
+  "cohort_sha256": "225d6abb54d875556d4db38da45c5ca77ecf6ea4971871b15c2a3727e55a90c0",
+  "ground_truth": "automatic same-action mutually nearest pairs, paired annotation boxes, not independently adjudicated"
+}

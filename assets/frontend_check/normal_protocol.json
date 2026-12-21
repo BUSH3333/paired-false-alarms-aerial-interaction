@@ -1,0 +1,17 @@
+{
+  "codes": [
+    78,
+    90,
+    96,
+    98
+  ],
+  "labels": [
+    "指向对方",
+    "击掌",
+    "交换物品",
+    "猜拳"
+  ],
+  "selection": "All skeleton entries for the four specified arm/hand interactions in UAV-Human official cross-subject v1 test subjects. Chosen as non-kick/non-push upper-limb interaction controls before reading predictions; no exclusion for q, missing poses, date or error. Use source action labels. Analyze separately from six-class performance and prior 212 clips.",
+  "classifier": "Frozen extended 561 coefficient 4, seeds 17/42/2026. Keep original association, 0.5 cutoff and unknown rule. q-group false alarm judgments / all classifiable judgments, independent unit is not a seed. Count distinct clips ever flagged. Show per action and unknowns. No six-class accuracy, precision, or positive recall for these negatives.",
+  "interval": "For descriptive low-minus-higher FPR difference use percentile cluster bootstrap by primary participant, 10000 draws, fixed RNG 20261205. Keep all seed results from a clip together, discard draws with an empty classifiable group and report retained draws. Compare source names, raw SHA-256, subject IDs and MMDD codes to original 773 and to the 212. This is an additional same-dataset analysis, not a new subject/date experiment."
+}

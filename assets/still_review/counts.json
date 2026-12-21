@@ -1,0 +1,38 @@
+{
+  "images": 472,
+  "nonempty": 462,
+  "empty": 10,
+  "regions": 489,
+  "image_transitions": {
+    "both": 23,
+    "crop_only": 5,
+    "whole_only": 7,
+    "neither": 427
+  },
+  "region_transitions": {
+    "both": 23,
+    "crop_only": 5,
+    "whole_only": 7,
+    "neither": 454
+  },
+  "table": [
+    [
+      "整图",
+      347,
+      112,
+      30,
+      "6.13"
+    ],
+    [
+      "标注框裁剪",
+      329,
+      132,
+      28,
+      "5.73"
+    ]
+  ],
+  "region_raw_two": [
+    31,
+    30
+  ]
+}

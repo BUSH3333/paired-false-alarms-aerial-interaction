@@ -1,0 +1,17 @@
+[
+  {
+    "file": "ctrgcn.py",
+    "url": "https://raw.githubusercontent.com/Uason-Chen/CTR-GCN/main/model/ctrgcn.py",
+    "sha256": "3a348ccf7c37f9f53deaf5fbd32af19b6cc1d631f8b044b2605e8b475a384934"
+  },
+  {
+    "file": "CTR_LICENSE",
+    "url": "https://raw.githubusercontent.com/Uason-Chen/CTR-GCN/main/LICENSE",
+    "sha256": "4b531055125dcda36059651634bdb424ad2612f4759b3d2067a731d2823d1cdc"
+  },
+  {
+    "file": "UAV_README.md",
+    "url": "https://raw.githubusercontent.com/SUTDCV/UAV-Human/master/README.md",
+    "sha256": "ff68176b6aa44d5af5a2eb63a6ca52e636bb4e42d2d2b5be00bd459ad0e972d9"
+  }
+]

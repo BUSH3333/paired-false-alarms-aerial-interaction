@@ -1,0 +1,6 @@
+{
+  "action_geometry_v1/runs/joint_id_17/best.pt": "e50b3cc167c4fe40eec6841ea6361d089cea9e2387325f2e83466e361cfed2e2",
+  "action_geometry_v1/runs/joint_id_42/best.pt": "2be24ebb37b74074b86ae894c9eb495bce933f6d529e39093176c83a7c08eeb4",
+  "action_geometry_v1/runs/joint_id_2026/best.pt": "673d9d7a1e75dc5c28efa782ea3c4babc32b437d741406ebecbcd5eeb4f160c2",
+  "interaction_temporal_v1/run/model561.npz": "5fbc06ef70150a6e66ab8f919626a8f42c1c3e4ac8dcdf0281ea2312594df0c3"
+}

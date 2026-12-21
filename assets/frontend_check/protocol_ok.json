@@ -1,0 +1,12 @@
+{
+  "purpose": "Annotated-box pose-front-end sensitivity test. Preserve earlier results separately. No selection by pose output.",
+  "cohorts": [
+    "original official TestSetFrames Drone1, all 19 frozen clips",
+    "fresh TrainSetFrames recordings: rank first-camera recording numbers numerically within Morning and Noon, exclude demonstration 1.1.1 and earlier test recordings, and take first three in each time block. No substitution for recordings lacking eligible events."
+  ],
+  "inclusion": "Same action and stable-track pairing as existing paper. Same 30-frame interruptions and minimum 15 frames. Inspect beginning/middle/end with boxes for gross misalignment before computing new predictions. Exclude only clearly incorrect boxes or false pairing; unclear finger contact uses source action label. Same physical event from a second camera excluded.",
+  "comparison": "Run both frozen original front end and RTMPose-m (body7, 256x192, official ONNX; padded single annotated person boxes scaled by 1.25; 0.5 per-joint confidence, standard native COCO17 order). Both feed the original association logic, three frozen models (17,42,2026), geometry scale 561, fusion coefficient 4, and unchanged q cutoff 0.5. No selection of front ends by observed outcomes. A larger share of frames yielding two poses need not indicate identity or keypoint accuracy.",
+  "outputs": "Primary numerator and denominator: classifiable clips out of all. Among classifiable clips count normal-as-kick/push per seed and distinct ever-flagged clips in each stratum; show source-video and action detail. No pooled inference treating seeds as independent. No six-class performance or attack recall estimate. No new verification of independent identities/dates.",
+  "decoder": "Standard MMPose SimCC minimum of the x and y peaks, coordinate split ratio 2.0. RGB mean/std, no flip. No temperature scaling or per-dataset calibration.",
+  "rtmpose_onnx_sha256": "5c0a4bf67953e6d2ac43ce15e77dc9d5d354ae18430a47d2c5963a7bc5683e3c"
+}

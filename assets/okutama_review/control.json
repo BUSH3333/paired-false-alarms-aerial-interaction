@@ -1,0 +1,17 @@
+{
+  "archived_clip_id": 32,
+  "video": "Human-Human Interaction/2/ACT_24_1(3).mp4",
+  "frames": [
+    1174,
+    1257
+  ],
+  "selection": "maximum archived q, known positive control for dual-person input",
+  "recomputed_q": 0.28125,
+  "both_people_frames": 20,
+  "predicted_classes": [
+    5,
+    5,
+    5
+  ],
+  "matches_archive": true
+}

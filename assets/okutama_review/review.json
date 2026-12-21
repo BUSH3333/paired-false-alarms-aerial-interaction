@@ -1,0 +1,33 @@
+{
+  "cohort_sha256": "44e7390445479f0eeedf0463507f584ac030b7f7e5953e844e68e95906d7f7bc",
+  "protocol_sha256": "179d252d41ea65ff8fffc1654ea720f623e1e1b2440fc8ef150839d51413dd65",
+  "examined_ids": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18
+  ],
+  "exclude": {},
+  "basis": "Before scoring, inspected two official bounding boxes at start, midpoint and end for every candidate. All 19 retained. Action semantics taken from source labels. Overlap apparent in hugs and several handshakes. Not independent duplicate annotation or verification of contact in every frame.",
+  "three_frame_views": [
+    "388fc801b515c84c5882c7981508b9dfbf8c427de84e354361ffd829eb9c5342",
+    "5ea3eeb23488d5cadab5f8cc1d5e48225c6e768bd984630f6f9137dc02f81027",
+    "9c0c34267d529b943ee1e64bf8dfe4140cfd9ec9520d1b312e3d74724867ed28",
+    "9c8a2373b9b3b57e88230222333c60728882653048b329ea3ba9721314b97019"
+  ]
+}

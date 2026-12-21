@@ -1,0 +1,35 @@
+{
+  "created_utc": "2026-11-18T00:57:34.826029+00:00",
+  "scope": "exploratory follow-up after published historical test diagnostics; no independently sealed aerial validation",
+  "baseline": "three frozen legacy_core checkpoints from core_validation_v1",
+  "arms": [
+    "legacy_core",
+    "joint_id",
+    "legacy_geometry",
+    "joint_id_geometry"
+  ],
+  "diagnostic_only": "geometry-only kernel classifier",
+  "selection": "highest three-seed mean six-class macro-F1 on selection among four arms; earliest listed arm breaks ties; equal class costs; report positive recall and normal FPR as trade-offs",
+  "roles": "fit=335 for geometry statistics, ridge fit and joint_id gradients; selection=114 for best epochs and candidate choice; previous calibration=112 used only for frozen supplementary scoring; evaluation=212 and NTU=120 one-pass retrospective diagnostics",
+  "nn": "zero-initialized 12x32 learned joint identities on visible inputs after input block, original recipe 30 epochs per seed",
+  "geometry": "person-symmetric named joint geometry, temporal quantiles over full sequence and thirds, median adjacent change; train-only median/IQR, median-distance RBF kernel ridge lambda .05",
+  "fusion": "softmax(log p_lite + 4 * geometry_ridge_scores); geometry-only softmax(4 * scores); no fit of fusion weights",
+  "test_report": "all planned arms retained; primary contrast development-selected vs frozen legacy; paired main-person bootstrap 2000 repetitions over 26 clusters for six-class accuracy and macro-F1; descriptive uncertainty given historical exposure",
+  "evaluation": "no threshold selection; full-coverage argmax for valid inputs; structurally empty inputs counted as unknown; AUC over valid inputs; positive class means kick or push",
+  "original": {
+    "train.py": "3dfabd5fd00d196e079599186186ef1ed630a8efbec55d94a5dcb27eae8ec971",
+    "models.py": "65fd02637af5f8d9703d4fbd513df97f6dd5408d78e7c60e2515a394e8caae37",
+    "vendor/legacy_backbone.py": "8109f271106ba183a63643f25e13bbe23511efb52bfdf15418126ce468207e0c",
+    "EVALUATION_FREEZE.json": "476ce69e358d7ea431109ab73c768618b3e6b1d18e62562fa7ff1bcc3b2e24a0",
+    "manifest.json": "043954301d543c72e8f1b4c74a9d908cae09278a79695e435ce95744f39fa5e3",
+    "fit.npz": "319a90d9e1981c4b8850fa6487f1de5dfd3503d1418c71a290a0468bab2e854c",
+    "selection.npz": "7a9dbce1a6e9a570c39e88865294b52c1e142a89cb51e7a045e7b06865b8d343",
+    "calibration.npz": "21687a0ea45b5abe315a4a358d2c02ea2cb5a552871ef392a2656e49ce684a11",
+    "evaluation.npz": "73aec3c2099221a03c9bb7d4e6f827fce7e9fd6b63066bcd5c1e61c9763d89c7",
+    "external_ntu.npz": "f38eca276e08d2dbb17741f6b0ce346eff0633805920b1f9f2917d1a0aae6693"
+  },
+  "scripts": {
+    "experiment.py": "5e8ad4296585213651d44e875aed92d54474bb9fd50d940cb173e2689239f377",
+    "geometry.py": "1190a700ac6cd5d0bb8725badfb71d61fb820e47ca4e3cb86676e7340a0142fa"
+  }
+}

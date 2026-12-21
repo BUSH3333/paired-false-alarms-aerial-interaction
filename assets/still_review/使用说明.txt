@@ -1,0 +1,14 @@
+附表H　单帧冲突区域的输入核查
+
+默认复测从 detections.json.gz 读取两种输入下检测框的中心、左右肩髋的位置及置信度，与原标注区域逐一匹配。输出文件为“单帧输入核查/逐区域核查.csv”和 counts.json。表格按标注区域计数，同一图片可以有多个区域。图像编号取自 JPEG 文件名末尾下划线后的标识，标注行号从1起算。压缩包中不含原始照片。
+
+如需从原图开始，使用原始数据的 datasets 目录、原姿态模型和安装 torch、ultralytics、opencv-python、numpy 的 Python 环境。用 PowerShell 在本说明所在目录运行以下命令，将三个路径替换成本机实际位置。归档内保留输入文件哈希、模型版本和推理依赖版本。protocol.json 记录运行前固定的判据与权重 SHA-256。
+
+$python = '项目环境的python.exe'
+$data = '本机原验证集所在的datasets目录'
+$weights = '本机权重目录\yolo26m-pose-fall-v3b.pt'
+& $python .\extract_still.py --data $data --weights $weights --out .\重提
+& $python ..\..\steps\still_review.py --source .\重提 --out .\重提\统计
+Compare-Object (Get-Content -Encoding UTF8 .\counts.json) (Get-Content -Encoding UTF8 .\重提\统计\counts.json)
+
+原资料包使用说明所列入口为 https://hub.vovzoo.cn/26 。图像来源场次、摄影设备和人员身份在本次标注中不可核实。本核查只统计肩髋达标的人体候选。原图与权重自备。

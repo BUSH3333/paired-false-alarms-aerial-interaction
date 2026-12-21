@@ -1,0 +1,10 @@
+{
+  "arm": "joint_id",
+  "seed": 42,
+  "epochs": 30,
+  "best_epoch": 30,
+  "selection_macro_f1": 0.8048245077656843,
+  "parameters": 25638,
+  "seconds": 29.974803600000087,
+  "protocol_sha256": "448123dfeb2b862a5f0b033b9e627b9ab26e9203bd7f4906646b03105e5c374e"
+}

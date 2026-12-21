@@ -1,0 +1,350 @@
+{
+  "created_utc": "2026-11-17T15:35:52.660491+00:00",
+  "thresholds": {
+    "legacy_core_17": {
+      "confidence": {
+        "threshold": 0.39860212802886963,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.23274399270097013,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.35496458411216736,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "legacy_core_42": {
+      "confidence": {
+        "threshold": 0.44275444746017456,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.26623099755052637,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.3468698561191559,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "legacy_core_2026": {
+      "confidence": {
+        "threshold": 0.4452860355377197,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.22325054571875358,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.35444894433021545,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "lite_plain_17": {
+      "confidence": {
+        "threshold": 0.2752930223941803,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.11313534294525096,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.25212883949279785,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "lite_plain_42": {
+      "confidence": {
+        "threshold": 0.28152889013290405,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.07568729065345459,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2325720489025116,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "lite_plain_2026": {
+      "confidence": {
+        "threshold": 0.2632023096084595,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.09074613703340328,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2451733946800232,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "lite_aug_17": {
+      "confidence": {
+        "threshold": 0.2697734832763672,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.11803309401116924,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.24416963756084442,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "lite_aug_42": {
+      "confidence": {
+        "threshold": 0.2817748785018921,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.08807547717417596,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2504585385322571,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "lite_aug_2026": {
+      "confidence": {
+        "threshold": 0.2691868841648102,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.09866803232196975,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2417922019958496,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "pair_aug_17": {
+      "confidence": {
+        "threshold": 0.2738100290298462,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.11190709622341555,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2524443566799164,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "pair_aug_42": {
+      "confidence": {
+        "threshold": 0.28840985894203186,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.09874760455962295,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2544301450252533,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "pair_aug_2026": {
+      "confidence": {
+        "threshold": 0.2796436846256256,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.11285730583726383,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.25363898277282715,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "evidence_mask_17": {
+      "confidence": {
+        "threshold": 0.28232303261756897,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.10390762465633441,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2549874484539032,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "evidence_mask_42": {
+      "confidence": {
+        "threshold": 0.2903086245059967,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.10032554332251609,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.24852429330348969,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "evidence_mask_2026": {
+      "confidence": {
+        "threshold": 0.2763507664203644,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.10146816339731168,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2512734830379486,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "evidence_time_17": {
+      "confidence": {
+        "threshold": 0.281579852104187,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.10355081369434949,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.2550460398197174,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "evidence_time_42": {
+      "confidence": {
+        "threshold": 0.29046425223350525,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.1004213493611621,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.24891330301761627,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "evidence_time_2026": {
+      "confidence": {
+        "threshold": 0.27893608808517456,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.10050571190074753,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.25097182393074036,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "ctrgcn_17": {
+      "confidence": {
+        "threshold": 0.6138190031051636,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.5178068435894799,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.5134478211402893,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "ctrgcn_42": {
+      "confidence": {
+        "threshold": 0.7228835225105286,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.6339720979055179,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.5266181230545044,
+        "calibration_coverage": 0.8035714285714286
+      }
+    },
+    "ctrgcn_2026": {
+      "confidence": {
+        "threshold": 0.6720890998840332,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "entropy": {
+        "threshold": 0.5666667257234357,
+        "calibration_coverage": 0.8035714285714286
+      },
+      "evidence": {
+        "threshold": 0.5194346904754639,
+        "calibration_coverage": 0.8035714285714286
+      }
+    }
+  },
+  "weights_sha256": {
+    "legacy_core_17": "db989a9527722a6d3b302f089745c3c935a0cecff1c3484817a7df167c573418",
+    "legacy_core_42": "7b5082c9988e8c91539abb235433ce579b1eabc3501fc62a9b7a458a11931ca7",
+    "legacy_core_2026": "fe8ae7190b81fb6e7178be7c2b07225eb781864e6ff2172585a83329c6b46cdc",
+    "lite_plain_17": "6d843ac026abcfe2a8b66d7ad3e0e339ba8e9b859e74045e501282985556c3b4",
+    "lite_plain_42": "879ace7f9101a9adf9382c552e46e487a5c92b311510edf6c730138d3768a38d",
+    "lite_plain_2026": "dd99ca2df08d2613cf6f91fff3f18f25cf662202196c3915935c3c2e09d9eeda",
+    "lite_aug_17": "c58bd0e0a3b5d4c38772c9a67c9e37384c299fc9f6bba921fdff4cd54b4d64f3",
+    "lite_aug_42": "5c7d70b93760af8053bcca17e136418877ec042ae36029a817119da0c5eec097",
+    "lite_aug_2026": "cb2560a956f204f7f41b9467350555cdb5096addf736da7e4593132846656abe",
+    "pair_aug_17": "2d1df7676a8a50931ab1fba565c20831e4cfc1c69ada1cf2847e45145f9b7101",
+    "pair_aug_42": "b9f6dd6c1d22b717b74c58ec09bbdf113a14da924affbaad4985aa9627d974ee",
+    "pair_aug_2026": "3e6b834f712d9b391311c02a50a89d1eaf06dd8a8e81453fd6e58d2278c7b532",
+    "evidence_mask_17": "004994f53f79d11c34121adfe8f3dd099135f63db8a5faf45060ccc7038b5298",
+    "evidence_mask_42": "965598a567ce4928f9f24c69fabb2ff9d3702c381986f26dd0918ba4c11da9fe",
+    "evidence_mask_2026": "59ebba89b2c448ed7cf0910579b34ef904b0a7e4e2e71138c62a4bc48778e072",
+    "evidence_time_17": "5e94386be445c783aae0186a72c0576b8a3d17e9a4d59a65008fb36c4f4d90ee",
+    "evidence_time_42": "d19be73787c3bd642a683edba48c35a74d1b019b6d524fe3b93f277936a78869",
+    "evidence_time_2026": "3adb76f858e3d1a539c602f1ab18eb0c487f780b42337267cc3caee6365a9457",
+    "ctrgcn_17": "9dccd6fe415fe75006ca392d3971302de20044a26650cab2790923929954db33",
+    "ctrgcn_42": "571758103cdd386d04a10e79460c1a85bbb03998f542935124627c99dda8b4d7",
+    "ctrgcn_2026": "1d4f0a146b83525e069c02e938dbb847fb57d9691379c5c9fc14086ba14aef25"
+  },
+  "evaluator_sha256": "ca7a71861794272f385cd01e71df3085d04168ec996355ea4f6296b51c0e2a3d",
+  "external_protocol_sha256": "4d365ecf20275922865f79a02701dddc55859f764d9cbe541dd5614c6cb9b184",
+  "external_data_sha256": "f38eca276e08d2dbb17741f6b0ce346eff0633805920b1f9f2917d1a0aae6693",
+  "legacy_addendum_sha256": "ee53d4abacd17acdf2e57ed39856b3670fa97b9a5b543a20d29c1133315750b5",
+  "hard_reject_definition": "zero observed joint entries; zero temporal edge support alone receives score zero and may be accepted if the calibration threshold is also zero",
+  "extra_predeclared_analysis": [
+    "test subset whose capture day occurs in none of the official-training pools; descriptive only and historical exposure remains",
+    "static middle-pose repetition with increasing original time, to distinguish removed motion from zero-time duplicate samples; no relabeling as normal",
+    "ranking curves average uniformly over tied scores to avoid file-order effects; actual calibrated thresholds include all ties"
+  ],
+  "primary_contrasts": [
+    [
+      "evidence_time",
+      "pair_aug"
+    ],
+    [
+      "evidence_mask",
+      "pair_aug"
+    ],
+    [
+      "evidence_time",
+      "ctrgcn"
+    ],
+    [
+      "evidence_time",
+      "legacy_core"
+    ]
+  ]
+}

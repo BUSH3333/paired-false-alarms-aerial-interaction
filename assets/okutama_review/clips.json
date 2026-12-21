@@ -1,0 +1,154 @@
+[
+  {
+    "video": "1.1.9",
+    "label": "handshaking",
+    "i": 4,
+    "j": 5,
+    "a": 390,
+    "b": 409
+  },
+  {
+    "video": "1.1.9",
+    "label": "handshaking",
+    "i": 4,
+    "j": 6,
+    "a": 240,
+    "b": 289
+  },
+  {
+    "video": "1.1.9",
+    "label": "handshaking",
+    "i": 5,
+    "j": 6,
+    "a": 560,
+    "b": 599
+  },
+  {
+    "video": "1.1.9",
+    "label": "handshaking",
+    "i": 43,
+    "j": 45,
+    "a": 1722,
+    "b": 1769
+  },
+  {
+    "video": "1.2.1",
+    "label": "handshaking",
+    "i": 0,
+    "j": 2,
+    "a": 940,
+    "b": 959
+  },
+  {
+    "video": "1.2.1",
+    "label": "handshaking",
+    "i": 0,
+    "j": 3,
+    "a": 780,
+    "b": 799
+  },
+  {
+    "video": "1.2.1",
+    "label": "handshaking",
+    "i": 0,
+    "j": 4,
+    "a": 610,
+    "b": 649
+  },
+  {
+    "video": "1.2.1",
+    "label": "handshaking",
+    "i": 1,
+    "j": 2,
+    "a": 840,
+    "b": 859
+  },
+  {
+    "video": "1.2.1",
+    "label": "handshaking",
+    "i": 1,
+    "j": 3,
+    "a": 660,
+    "b": 699
+  },
+  {
+    "video": "1.2.1",
+    "label": "handshaking",
+    "i": 1,
+    "j": 4,
+    "a": 541,
+    "b": 569
+  },
+  {
+    "video": "1.2.1",
+    "label": "hugging",
+    "i": 0,
+    "j": 2,
+    "a": 970,
+    "b": 1019
+  },
+  {
+    "video": "1.2.1",
+    "label": "hugging",
+    "i": 0,
+    "j": 3,
+    "a": 810,
+    "b": 849
+  },
+  {
+    "video": "1.2.1",
+    "label": "hugging",
+    "i": 0,
+    "j": 4,
+    "a": 650,
+    "b": 709
+  },
+  {
+    "video": "1.2.1",
+    "label": "hugging",
+    "i": 1,
+    "j": 2,
+    "a": 870,
+    "b": 929
+  },
+  {
+    "video": "1.2.1",
+    "label": "hugging",
+    "i": 1,
+    "j": 3,
+    "a": 720,
+    "b": 759
+  },
+  {
+    "video": "1.2.3",
+    "label": "hugging",
+    "i": 13,
+    "j": 14,
+    "a": 280,
+    "b": 329
+  },
+  {
+    "video": "1.2.10",
+    "label": "hugging",
+    "i": 28,
+    "j": 29,
+    "a": 721,
+    "b": 789
+  },
+  {
+    "video": "1.2.10",
+    "label": "hugging",
+    "i": 28,
+    "j": 29,
+    "a": 820,
+    "b": 869
+  },
+  {
+    "video": "1.2.10",
+    "label": "hugging",
+    "i": 28,
+    "j": 29,
+    "a": 1000,
+    "b": 1080
+  }
+]

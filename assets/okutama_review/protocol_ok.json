@@ -1,0 +1,8 @@
+{
+  "source": "Okutama-Action authors, official TestSetFrames layout, distributed via tnganhkit/okutama-action-yolo",
+  "version": "Pilot protocol fixed before examining action labels or model predictions. Retain this file with cohort and hashes.",
+  "selection": "All five Drone1 recordings in TestSetFrames (1.1.8,1.1.9,1.2.1,1.2.3,1.2.10). Do not include simultaneous Drone2 or the previous engineering sample 1.1.1. No selection by pose coverage or model output.",
+  "images": "1280x720; divide 3840x2160 tracking-label coordinates by 3. Exclude lost or invalid boxes; retain occluded and interpolated official records. Confirm coordinate convention visually before prediction.",
+  "eligibility": "Two distinct tracks with the same HandShaking/Hugging label, mutual unique nearest centers, <=1.5 times larger box height, consecutive frames. Per recording, action and pair, merge runs separated by <=30 frames and keep longest continuous run >=15 frames (30 fps). Check start, middle and end images with boxes before scoring. Exclude visibly wrong localization/pairing or insufficient evidence, record reason. Single reviewer; participant/date independence unverified.",
+  "scoring": "Existing Aeriform annotated-box frontend and frozen 561 extended, coefficient 4, seeds 17,42,2026; q<0.5 vs >=0.5, fixed original q/valid. Primary false alarm among classified judgments as a count over 3 per classified clip; report unique clips ever flagged, both stratum sizes and unknowns. Empty classifiable group => difference unestimable. Descriptive counts by recording; no threshold adjustment, no recalibration."
+}

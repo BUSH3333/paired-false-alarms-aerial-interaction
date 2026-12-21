@@ -1,0 +1,12 @@
+{
+  "created": "2026-11-18T11:18:24.890058+00:00",
+  "oof_cut": 0.5958336889351419,
+  "threshold": 0.5958336889351419,
+  "protocol": "46bf1f97130d4f63750da1814a4d558a41067ebdab76f691895b8e7e669a13bd",
+  "model": "f3c6feec48db86cc501ab30d6c856b4de9ab91162f38befdfc7794c4c0cd5721",
+  "targets": [
+    2,
+    3,
+    4
+  ]
+}

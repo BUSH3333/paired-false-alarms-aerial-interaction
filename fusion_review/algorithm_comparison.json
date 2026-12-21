@@ -1,0 +1,819 @@
+{
+  "cohort": {
+    "n": 212,
+    "n_people": 26,
+    "class_counts": [
+      36,
+      36,
+      35,
+      35,
+      35,
+      35
+    ],
+    "scope": "Retrospective, full coverage of provided clipped UAV-Human skeleton inputs"
+  },
+  "criterion": {
+    "fpr_ceiling": 0.059523809523809514,
+    "ceiling_source": "original 335-clip fusion empirical FPR",
+    "sort": "accuracy, then macro F1, then focus recall, then lower FPR",
+    "note": "post hoc comparison of frozen decisions, no thresholds tuned on evaluation"
+  },
+  "selected": "561_pool",
+  "budget_ranking": [
+    "561_pool",
+    "561_old_part_time",
+    "335_pool",
+    "335_old_only",
+    "legacy_geometry",
+    "335_old_part",
+    "335_old",
+    "evidence_mask",
+    "evidence_time"
+  ],
+  "max_accuracy": "561_weight",
+  "max_recall": "561_old_part_only",
+  "per_fit_budget": {
+    "335": "335_pool",
+    "561": "561_pool"
+  },
+  "nondominated": [
+    "335_part_only",
+    "561_part",
+    "561_old_part",
+    "561_old_part_only",
+    "561_weight",
+    "561_pool"
+  ],
+  "selected_minus_comparator_ci": {
+    "561_old_part_time": {
+      "accuracy": [
+        -0.00917431192660545,
+        0.0301422661263088
+      ],
+      "macro_f1": [
+        -0.0077294038556216275,
+        0.03263369864656432
+      ],
+      "recall": [
+        -0.018518518518518382,
+        0.06666666666666676
+      ],
+      "fpr": [
+        -0.04301075268817204,
+        0.004765406162464939
+      ]
+    },
+    "335_old": {
+      "accuracy": [
+        0.010201504844362106,
+        0.08189774904214554
+      ],
+      "macro_f1": [
+        0.011937466815634236,
+        0.08790565487052035
+      ],
+      "recall": [
+        0.005046791443850192,
+        0.15740740740740738
+      ],
+      "fpr": [
+        -0.046568627450980386,
+        0.007575757575757583
+      ]
+    },
+    "ctrgcn": {
+      "accuracy": [
+        0.05841709621993118,
+        0.13817663817663817
+      ],
+      "macro_f1": [
+        0.06565880037385471,
+        0.14608536704672342
+      ],
+      "recall": [
+        0.0,
+        0.1885964912280702
+      ],
+      "fpr": [
+        -0.1484375,
+        -0.04486788617886184
+      ]
+    }
+  },
+  "methods": {
+    "legacy_core": {
+      "title": "原始 ST-GCN-lite",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.5628930817610063,
+      "macro_f1": 0.5659558705642181,
+      "precision": 0.7761507936507938,
+      "recall": 0.5509259259259259,
+      "focus_f1": 0.6397108167396957,
+      "fpr": 0.0880952380952381,
+      "correct": 119.33333333333333,
+      "focus_hits": 39.666666666666664,
+      "false_alarms": 12.333333333333334,
+      "auc": 0.8284060846560847,
+      "per_model_correct": [
+        117,
+        120,
+        121
+      ],
+      "per_model_FPR_count": [
+        20,
+        12,
+        5
+      ]
+    },
+    "lite_plain": {
+      "title": "结构化轻量骨干",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.4842767295597485,
+      "macro_f1": 0.4762796075501681,
+      "precision": 0.628219563687544,
+      "recall": 0.4305555555555556,
+      "focus_f1": 0.50814639905549,
+      "fpr": 0.12857142857142856,
+      "correct": 102.66666666666667,
+      "focus_hits": 31.0,
+      "false_alarms": 18.0,
+      "auc": 0.7585648148148149,
+      "per_model_correct": [
+        100,
+        105,
+        103
+      ],
+      "per_model_FPR_count": [
+        16,
+        19,
+        19
+      ]
+    },
+    "lite_aug": {
+      "title": "结构化骨干＋增强",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.4921383647798742,
+      "macro_f1": 0.48507929928563737,
+      "precision": 0.6276512537382103,
+      "recall": 0.5185185185185185,
+      "focus_f1": 0.5635125578387989,
+      "fpr": 0.15476190476190477,
+      "correct": 104.33333333333333,
+      "focus_hits": 37.333333333333336,
+      "false_alarms": 21.666666666666668,
+      "auc": 0.7611772486772487,
+      "per_model_correct": [
+        98,
+        112,
+        103
+      ],
+      "per_model_FPR_count": [
+        18,
+        21,
+        26
+      ]
+    },
+    "pair_aug": {
+      "title": "普通双人关系",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.5,
+      "macro_f1": 0.4943574952913295,
+      "precision": 0.68708545557442,
+      "recall": 0.48148148148148145,
+      "focus_f1": 0.5610813295667713,
+      "fpr": 0.10952380952380952,
+      "correct": 106.0,
+      "focus_hits": 34.666666666666664,
+      "false_alarms": 15.333333333333334,
+      "auc": 0.7667658730158731,
+      "per_model_correct": [
+        96,
+        113,
+        109
+      ],
+      "per_model_FPR_count": [
+        14,
+        18,
+        14
+      ]
+    },
+    "evidence_mask": {
+      "title": "观测与断点约束",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.47327044025157233,
+      "macro_f1": 0.4564139430890355,
+      "precision": 0.7351254480286737,
+      "recall": 0.300925925925926,
+      "focus_f1": 0.4267518128169185,
+      "fpr": 0.054761904761904755,
+      "correct": 100.33333333333333,
+      "focus_hits": 21.666666666666668,
+      "false_alarms": 7.666666666666667,
+      "auc": 0.7531084656084656,
+      "per_model_correct": [
+        94,
+        106,
+        101
+      ],
+      "per_model_FPR_count": [
+        9,
+        5,
+        9
+      ]
+    },
+    "evidence_time": {
+      "title": "约束＋原帧间隔",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.4716981132075471,
+      "macro_f1": 0.45433216742235416,
+      "precision": 0.7333333333333334,
+      "recall": 0.2962962962962963,
+      "focus_f1": 0.42186571598336303,
+      "fpr": 0.054761904761904755,
+      "correct": 100.0,
+      "focus_hits": 21.333333333333332,
+      "false_alarms": 7.666666666666667,
+      "auc": 0.7528439153439154,
+      "per_model_correct": [
+        94,
+        105,
+        101
+      ],
+      "per_model_FPR_count": [
+        9,
+        5,
+        9
+      ]
+    },
+    "ctrgcn": {
+      "title": "CTR-GCN",
+      "group": "神经基线",
+      "fit_count": 335,
+      "accuracy": 0.5676100628930817,
+      "macro_f1": 0.570103097230561,
+      "precision": 0.7072871572871572,
+      "recall": 0.5833333333333334,
+      "focus_f1": 0.6320157022677354,
+      "fpr": 0.1357142857142857,
+      "correct": 120.33333333333333,
+      "focus_hits": 42.0,
+      "false_alarms": 19.0,
+      "auc": 0.7926587301587301,
+      "per_model_correct": [
+        125,
+        120,
+        116
+      ],
+      "per_model_FPR_count": [
+        27,
+        7,
+        23
+      ]
+    },
+    "joint_id": {
+      "title": "关节身份 ST-GCN-lite",
+      "group": "旧版对照",
+      "fit_count": 335,
+      "accuracy": 0.5723270440251572,
+      "macro_f1": 0.5771126757367931,
+      "precision": 0.768449074074074,
+      "recall": 0.5601851851851851,
+      "focus_f1": 0.6445292002186891,
+      "fpr": 0.09047619047619047,
+      "correct": 121.33333333333333,
+      "focus_hits": 40.333333333333336,
+      "false_alarms": 12.666666666666666,
+      "auc": 0.836574074074074,
+      "per_model_correct": [
+        119,
+        122,
+        123
+      ],
+      "per_model_FPR_count": [
+        19,
+        11,
+        8
+      ]
+    },
+    "legacy_geometry": {
+      "title": "原骨干＋原几何",
+      "group": "旧版对照",
+      "fit_count": 335,
+      "accuracy": 0.6257861635220127,
+      "macro_f1": 0.6299331325030392,
+      "precision": 0.8513380781842633,
+      "recall": 0.6018518518518519,
+      "focus_f1": 0.7026604822358108,
+      "fpr": 0.05714285714285714,
+      "correct": 132.66666666666666,
+      "focus_hits": 43.333333333333336,
+      "false_alarms": 8.0,
+      "auc": 0.8840608465608466,
+      "per_model_correct": [
+        132,
+        135,
+        131
+      ],
+      "per_model_FPR_count": [
+        13,
+        8,
+        3
+      ]
+    },
+    "335_old": {
+      "title": "原几何融合",
+      "group": "融合",
+      "fit_count": 335,
+      "accuracy": 0.6210691823899371,
+      "macro_f1": 0.6262559097673496,
+      "precision": 0.8413097695218438,
+      "recall": 0.6064814814814815,
+      "focus_f1": 0.7039862607928405,
+      "fpr": 0.059523809523809514,
+      "correct": 131.66666666666666,
+      "focus_hits": 43.666666666666664,
+      "false_alarms": 8.333333333333334,
+      "auc": 0.885813492063492,
+      "per_model_correct": [
+        131,
+        134,
+        130
+      ],
+      "per_model_FPR_count": [
+        11,
+        7,
+        7
+      ]
+    },
+    "335_old_only": {
+      "title": "原几何单支",
+      "group": "几何单支",
+      "fit_count": 335,
+      "accuracy": 0.6320754716981132,
+      "macro_f1": 0.6301026472958843,
+      "precision": 0.8571428571428571,
+      "recall": 0.5833333333333334,
+      "focus_f1": 0.6942148760330579,
+      "fpr": 0.05,
+      "correct": 134.0,
+      "focus_hits": 42.0,
+      "false_alarms": 7.0,
+      "auc": 0.8814484126984127,
+      "per_model_correct": [
+        134
+      ],
+      "per_model_FPR_count": [
+        7
+      ]
+    },
+    "335_part": {
+      "title": "部位几何融合",
+      "group": "融合",
+      "fit_count": 335,
+      "accuracy": 0.6163522012578616,
+      "macro_f1": 0.617803208987682,
+      "precision": 0.80295290065405,
+      "recall": 0.6203703703703703,
+      "focus_f1": 0.6997939360144084,
+      "fpr": 0.07857142857142857,
+      "correct": 130.66666666666666,
+      "focus_hits": 44.666666666666664,
+      "false_alarms": 11.0,
+      "auc": 0.8911044973544974,
+      "per_model_correct": [
+        129,
+        131,
+        132
+      ],
+      "per_model_FPR_count": [
+        13,
+        10,
+        10
+      ]
+    },
+    "335_part_only": {
+      "title": "部位几何单支",
+      "group": "几何单支",
+      "fit_count": 335,
+      "accuracy": 0.6084905660377359,
+      "macro_f1": 0.6074281682443103,
+      "precision": 0.72,
+      "recall": 0.75,
+      "focus_f1": 0.7346938775510204,
+      "fpr": 0.15,
+      "correct": 129.0,
+      "focus_hits": 54.0,
+      "false_alarms": 21.0,
+      "auc": 0.8925595238095239,
+      "per_model_correct": [
+        129
+      ],
+      "per_model_FPR_count": [
+        21
+      ]
+    },
+    "335_old_part": {
+      "title": "原几何＋部位几何融合",
+      "group": "融合",
+      "fit_count": 335,
+      "accuracy": 0.6226415094339622,
+      "macro_f1": 0.6260125871107971,
+      "precision": 0.844367816091954,
+      "recall": 0.6157407407407408,
+      "focus_f1": 0.7113072719630097,
+      "fpr": 0.059523809523809514,
+      "correct": 132.0,
+      "focus_hits": 44.333333333333336,
+      "false_alarms": 8.333333333333334,
+      "auc": 0.8909060846560847,
+      "per_model_correct": [
+        131,
+        134,
+        131
+      ],
+      "per_model_FPR_count": [
+        12,
+        6,
+        7
+      ]
+    },
+    "335_old_part_only": {
+      "title": "原几何＋部位几何单支",
+      "group": "几何单支",
+      "fit_count": 335,
+      "accuracy": 0.6320754716981132,
+      "macro_f1": 0.6298897951712561,
+      "precision": 0.7910447761194029,
+      "recall": 0.7361111111111112,
+      "focus_f1": 0.762589928057554,
+      "fpr": 0.1,
+      "correct": 134.0,
+      "focus_hits": 53.0,
+      "false_alarms": 14.0,
+      "auc": 0.903968253968254,
+      "per_model_correct": [
+        134
+      ],
+      "per_model_FPR_count": [
+        14
+      ]
+    },
+    "335_old_part_time": {
+      "title": "几何时序融合",
+      "group": "融合",
+      "fit_count": 335,
+      "accuracy": 0.6226415094339622,
+      "macro_f1": 0.6271777190844955,
+      "precision": 0.8332936507936508,
+      "recall": 0.5925925925925927,
+      "focus_f1": 0.6919171220400729,
+      "fpr": 0.06190476190476191,
+      "correct": 132.0,
+      "focus_hits": 42.666666666666664,
+      "false_alarms": 8.666666666666666,
+      "auc": 0.8892195767195767,
+      "per_model_correct": [
+        130,
+        135,
+        131
+      ],
+      "per_model_FPR_count": [
+        12,
+        7,
+        7
+      ]
+    },
+    "335_old_part_time_only": {
+      "title": "几何时序单支",
+      "group": "几何单支",
+      "fit_count": 335,
+      "accuracy": 0.6273584905660378,
+      "macro_f1": 0.6327745083035371,
+      "precision": 0.796875,
+      "recall": 0.7083333333333334,
+      "focus_f1": 0.75,
+      "fpr": 0.09285714285714286,
+      "correct": 133.0,
+      "focus_hits": 51.0,
+      "false_alarms": 13.0,
+      "auc": 0.910218253968254,
+      "per_model_correct": [
+        133
+      ],
+      "per_model_FPR_count": [
+        13
+      ]
+    },
+    "335_weight": {
+      "title": "高几何权重（16）",
+      "group": "融合",
+      "fit_count": 335,
+      "accuracy": 0.630503144654088,
+      "macro_f1": 0.6322670773640034,
+      "precision": 0.7908558275789913,
+      "recall": 0.6296296296296297,
+      "focus_f1": 0.7007956702613191,
+      "fpr": 0.0857142857142857,
+      "correct": 133.66666666666666,
+      "focus_hits": 45.333333333333336,
+      "false_alarms": 12.0,
+      "auc": 0.9045304232804233,
+      "per_model_correct": [
+        134,
+        135,
+        132
+      ],
+      "per_model_FPR_count": [
+        13,
+        12,
+        11
+      ]
+    },
+    "335_pool": {
+      "title": "三种子概率集成",
+      "group": "概率集成",
+      "fit_count": 335,
+      "accuracy": 0.6415094339622641,
+      "macro_f1": 0.6489071496104811,
+      "precision": 0.8823529411764706,
+      "recall": 0.625,
+      "focus_f1": 0.7317073170731707,
+      "fpr": 0.04285714285714286,
+      "correct": 136.0,
+      "focus_hits": 45.0,
+      "false_alarms": 6.0,
+      "auc": 0.8968253968253969,
+      "per_model_correct": [
+        136
+      ],
+      "per_model_FPR_count": [
+        6
+      ]
+    },
+    "561_old": {
+      "title": "原几何融合",
+      "group": "融合",
+      "fit_count": 561,
+      "accuracy": 0.6446540880503145,
+      "macro_f1": 0.6514732355920753,
+      "precision": 0.8473218199351275,
+      "recall": 0.6527777777777778,
+      "focus_f1": 0.7364724467207967,
+      "fpr": 0.06190476190476191,
+      "correct": 136.66666666666666,
+      "focus_hits": 47.0,
+      "false_alarms": 8.666666666666666,
+      "auc": 0.9052579365079365,
+      "per_model_correct": [
+        132,
+        138,
+        140
+      ],
+      "per_model_FPR_count": [
+        13,
+        7,
+        6
+      ]
+    },
+    "561_old_only": {
+      "title": "原几何单支",
+      "group": "几何单支",
+      "fit_count": 561,
+      "accuracy": 0.6650943396226415,
+      "macro_f1": 0.6691478017299198,
+      "precision": 0.7428571428571429,
+      "recall": 0.7222222222222222,
+      "focus_f1": 0.7323943661971831,
+      "fpr": 0.12857142857142856,
+      "correct": 141.0,
+      "focus_hits": 52.0,
+      "false_alarms": 18.0,
+      "auc": 0.9154761904761904,
+      "per_model_correct": [
+        141
+      ],
+      "per_model_FPR_count": [
+        18
+      ]
+    },
+    "561_part": {
+      "title": "部位几何融合",
+      "group": "融合",
+      "fit_count": 561,
+      "accuracy": 0.6588050314465409,
+      "macro_f1": 0.6639292469157431,
+      "precision": 0.8258886534839925,
+      "recall": 0.6990740740740741,
+      "focus_f1": 0.7569781787339039,
+      "fpr": 0.07619047619047618,
+      "correct": 139.66666666666666,
+      "focus_hits": 50.333333333333336,
+      "false_alarms": 10.666666666666666,
+      "auc": 0.9071759259259259,
+      "per_model_correct": [
+        137,
+        142,
+        140
+      ],
+      "per_model_FPR_count": [
+        13,
+        10,
+        9
+      ]
+    },
+    "561_part_only": {
+      "title": "部位几何单支",
+      "group": "几何单支",
+      "fit_count": 561,
+      "accuracy": 0.6698113207547169,
+      "macro_f1": 0.6701043394853766,
+      "precision": 0.7142857142857143,
+      "recall": 0.7638888888888888,
+      "focus_f1": 0.738255033557047,
+      "fpr": 0.15714285714285714,
+      "correct": 142.0,
+      "focus_hits": 55.0,
+      "false_alarms": 22.0,
+      "auc": 0.899702380952381,
+      "per_model_correct": [
+        142
+      ],
+      "per_model_FPR_count": [
+        22
+      ]
+    },
+    "561_old_part": {
+      "title": "原几何＋部位几何融合",
+      "group": "融合",
+      "fit_count": 561,
+      "accuracy": 0.6540880503144654,
+      "macro_f1": 0.6605866808610604,
+      "precision": 0.8535037878787879,
+      "recall": 0.6851851851851851,
+      "focus_f1": 0.7591863517060368,
+      "fpr": 0.0619047619047619,
+      "correct": 138.66666666666666,
+      "focus_hits": 49.333333333333336,
+      "false_alarms": 8.666666666666666,
+      "auc": 0.9087632275132275,
+      "per_model_correct": [
+        135,
+        142,
+        139
+      ],
+      "per_model_FPR_count": [
+        13,
+        5,
+        8
+      ]
+    },
+    "561_old_part_only": {
+      "title": "原几何＋部位几何单支",
+      "group": "几何单支",
+      "fit_count": 561,
+      "accuracy": 0.6792452830188679,
+      "macro_f1": 0.6772022708642428,
+      "precision": 0.7215189873417721,
+      "recall": 0.7916666666666666,
+      "focus_f1": 0.7549668874172185,
+      "fpr": 0.15714285714285714,
+      "correct": 144.0,
+      "focus_hits": 57.0,
+      "false_alarms": 22.0,
+      "auc": 0.9168650793650793,
+      "per_model_correct": [
+        144
+      ],
+      "per_model_FPR_count": [
+        22
+      ]
+    },
+    "561_old_part_time": {
+      "title": "几何时序融合",
+      "group": "融合",
+      "fit_count": 561,
+      "accuracy": 0.6556603773584905,
+      "macro_f1": 0.662710144954684,
+      "precision": 0.851420917773119,
+      "recall": 0.6574074074074074,
+      "focus_f1": 0.7414006734006735,
+      "fpr": 0.059523809523809514,
+      "correct": 139.0,
+      "focus_hits": 47.333333333333336,
+      "false_alarms": 8.333333333333334,
+      "auc": 0.9086640211640211,
+      "per_model_correct": [
+        138,
+        141,
+        138
+      ],
+      "per_model_FPR_count": [
+        11,
+        5,
+        9
+      ]
+    },
+    "561_old_part_time_only": {
+      "title": "几何时序单支",
+      "group": "几何单支",
+      "fit_count": 561,
+      "accuracy": 0.6650943396226415,
+      "macro_f1": 0.6663374645710565,
+      "precision": 0.6867469879518072,
+      "recall": 0.7916666666666666,
+      "focus_f1": 0.7354838709677419,
+      "fpr": 0.18571428571428572,
+      "correct": 141.0,
+      "focus_hits": 57.0,
+      "false_alarms": 26.0,
+      "auc": 0.9264880952380953,
+      "per_model_correct": [
+        141
+      ],
+      "per_model_FPR_count": [
+        26
+      ]
+    },
+    "561_weight": {
+      "title": "高几何权重（16）",
+      "group": "融合",
+      "fit_count": 561,
+      "accuracy": 0.6871069182389937,
+      "macro_f1": 0.6923169505636922,
+      "precision": 0.8073671497584541,
+      "recall": 0.7361111111111112,
+      "focus_f1": 0.7698512028925045,
+      "fpr": 0.09047619047619049,
+      "correct": 145.66666666666666,
+      "focus_hits": 53.0,
+      "false_alarms": 12.666666666666666,
+      "auc": 0.9299603174603175,
+      "per_model_correct": [
+        146,
+        147,
+        144
+      ],
+      "per_model_FPR_count": [
+        12,
+        14,
+        12
+      ]
+    },
+    "561_pool": {
+      "title": "三种子概率集成",
+      "group": "概率集成",
+      "fit_count": 561,
+      "accuracy": 0.6650943396226415,
+      "macro_f1": 0.6749437563329161,
+      "precision": 0.8909090909090909,
+      "recall": 0.6805555555555556,
+      "focus_f1": 0.7716535433070866,
+      "fpr": 0.04285714285714286,
+      "correct": 141.0,
+      "focus_hits": 49.0,
+      "false_alarms": 6.0,
+      "auc": 0.9174603174603174,
+      "per_model_correct": [
+        141
+      ],
+      "per_model_FPR_count": [
+        6
+      ]
+    }
+  },
+  "archive_sha256": {
+    "interaction_temporal_v1\\run\\evaluation_predictions.npz": "dd33e894bf8afb07e8297232d0ae51fb73f34d3f0bc9efdae227addde9e8e131",
+    "core_validation_v1\\manifest.json": "043954301d543c72e8f1b4c74a9d908cae09278a79695e435ce95744f39fa5e3",
+    "core_validation_v1\\evaluation.npz": "73aec3c2099221a03c9bb7d4e6f827fce7e9fd6b63066bcd5c1e61c9763d89c7",
+    "core_validation_v1\\runs\\legacy_core_17\\evaluation_predictions.npz": "2b73c31d728a5571e2e7d24b51845c845f6f82e43c580fb0823e15db3b3413cd",
+    "core_validation_v1\\runs\\legacy_core_42\\evaluation_predictions.npz": "35c540f7b68653edaabf79130bcb681dd7be8391f3651903a09a23c93dbe778b",
+    "core_validation_v1\\runs\\legacy_core_2026\\evaluation_predictions.npz": "f59abea2c483eddb5adc409b61336d2401f38b35dca177ca455007ee90d1cd38",
+    "core_validation_v1\\runs\\lite_plain_17\\evaluation_predictions.npz": "cc09a69d21022bb560f3c6b81b738ca85cfcaa6ef3072e5fca0dcd681af1bec8",
+    "core_validation_v1\\runs\\lite_plain_42\\evaluation_predictions.npz": "c7afdc17a153c3f51bc0bb13134c82d1fc54c02da56458ed73c99267474bfdd5",
+    "core_validation_v1\\runs\\lite_plain_2026\\evaluation_predictions.npz": "fe9b6cac50e0453de669633cf1e74147729bc3e2cb623105fe5a1fb3d5b24058",
+    "core_validation_v1\\runs\\lite_aug_17\\evaluation_predictions.npz": "d1c73886cae77794c2466e5b3d7ed2e6bc8ecf642ad9d480e31d2084ce13a326",
+    "core_validation_v1\\runs\\lite_aug_42\\evaluation_predictions.npz": "7469a4040f63dc1d22550e0a6f7ca017f08cdf302727f254e33c72d4176337af",
+    "core_validation_v1\\runs\\lite_aug_2026\\evaluation_predictions.npz": "0ce64a385f6537b4a4550fc2172ba436f013683c96866ff5f09a2ac5fb5496d3",
+    "core_validation_v1\\runs\\pair_aug_17\\evaluation_predictions.npz": "7769af8c20797903c8768b6062773b7a41d6df2057ef9f764c74c739d2cb85f7",
+    "core_validation_v1\\runs\\pair_aug_42\\evaluation_predictions.npz": "455a611f29ae9782ab19f95a3528090fe71ad0091d0063a08c62ce7170f37159",
+    "core_validation_v1\\runs\\pair_aug_2026\\evaluation_predictions.npz": "bb794289a30370af6c8876ed9926ed940785412973102ebbc0e54139c798c56d",
+    "core_validation_v1\\runs\\evidence_mask_17\\evaluation_predictions.npz": "987d85c907e2508bd48a8d7d1bfa68a6ade1d5225b8c14a1e3e8b518dea3d54d",
+    "core_validation_v1\\runs\\evidence_mask_42\\evaluation_predictions.npz": "829d5236287946151eee3a77b65b24ceb74c4e3cc8dfae8ad6b740fae5b6405d",
+    "core_validation_v1\\runs\\evidence_mask_2026\\evaluation_predictions.npz": "0c8fa72604fc8d0974db5ea8414bc8394950115d39f68deb6667550bfc407487",
+    "core_validation_v1\\runs\\evidence_time_17\\evaluation_predictions.npz": "0ae5844f7c182f0337c404ab8153361865af9ad7a92362738f5a619e3dba34b8",
+    "core_validation_v1\\runs\\evidence_time_42\\evaluation_predictions.npz": "e1779e9dcf73d4f9c5772707b282f5636d93c6dbe53ab3cae009d3a920486805",
+    "core_validation_v1\\runs\\evidence_time_2026\\evaluation_predictions.npz": "5249acc0aa1f8c0722c722b859bd994705a51470f713939541f642d3af3aff55",
+    "core_validation_v1\\runs\\ctrgcn_17\\evaluation_predictions.npz": "38befdc6a576afb3804893626d200266665951a5c5c7962dd5c5f8f99e0da1c1",
+    "core_validation_v1\\runs\\ctrgcn_42\\evaluation_predictions.npz": "7560ff1386ce89dd7e4ba411238b9e9fb76ec4738e3e67868c25d88e63acd2f3",
+    "core_validation_v1\\runs\\ctrgcn_2026\\evaluation_predictions.npz": "09d88f025c4a2dc457cbe2d20d330378df3cf3be89b612dfed7e015f2c071f30",
+    "action_geometry_v1\\evaluation_predictions.npz": "56a21939e1f541ecab90b12705b37c2cc8a8cfcd1771db36b9192bcad3064fc7"
+  },
+  "weight_protocol_sha256": "141b6f6e1f91d51e5f183df4193453caa7dcf6dc42e0c770b56063794f0736e3",
+  "round2_result_sha256": "be1b3ac2dede71471db24b27ae52f87b39b1d835d4309571284e0d2beeafdbbe"
+}

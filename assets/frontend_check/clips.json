@@ -1,0 +1,122 @@
+[
+  {
+    "video": "1.1.2",
+    "label": "hugging",
+    "i": 1,
+    "j": 2,
+    "a": 230,
+    "b": 399
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 6,
+    "j": 8,
+    "a": 240,
+    "b": 299
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 25,
+    "j": 26,
+    "a": 830,
+    "b": 889
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 45,
+    "j": 48,
+    "a": 1276,
+    "b": 1299
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 45,
+    "j": 48,
+    "a": 1330,
+    "b": 1419
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 46,
+    "j": 47,
+    "a": 1441,
+    "b": 1459
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 46,
+    "j": 49,
+    "a": 1240,
+    "b": 1260
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 46,
+    "j": 49,
+    "a": 1650,
+    "b": 1709
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 47,
+    "j": 48,
+    "a": 1190,
+    "b": 1209
+  },
+  {
+    "video": "1.1.4",
+    "label": "handshaking",
+    "i": 47,
+    "j": 48,
+    "a": 1700,
+    "b": 1759
+  },
+  {
+    "video": "1.1.4",
+    "label": "hugging",
+    "i": 4,
+    "j": 5,
+    "a": 140,
+    "b": 199
+  },
+  {
+    "video": "1.1.4",
+    "label": "hugging",
+    "i": 5,
+    "j": 8,
+    "a": 320,
+    "b": 339
+  },
+  {
+    "video": "1.1.4",
+    "label": "hugging",
+    "i": 24,
+    "j": 25,
+    "a": 640,
+    "b": 669
+  },
+  {
+    "video": "1.1.4",
+    "label": "hugging",
+    "i": 46,
+    "j": 49,
+    "a": 1730,
+    "b": 1759
+  },
+  {
+    "video": "1.2.5",
+    "label": "handshaking",
+    "i": 2,
+    "j": 12,
+    "a": 500,
+    "b": 519
+  }
+]
